@@ -6,12 +6,13 @@ public enum Restart { Never, PerLevel, PerRoom, PerCode }
 
 /// <summary>Ett objekt att numrera. Koordinater i meter.</summary>
 public sealed record NumberItem(long Id, string Level, double LevelElevation, string Room, double X, double Y,
-    string Bip = "", string TypeId = "");
+    string Bip = "", string TypeId = "", int BipDigits = 2);
 
 public sealed record NumberResult(Dictionary<long, string> Assigned, Dictionary<long, string> Skipped);
 
 /// <summary>
 /// Mönster med fälten {bip}, {typeid}, {plan}, {plannr}, {rum} och {nr}. {nr:4} ger 0001, 0002 ...
+/// Efter {bip} får {nr} utan siffra så många siffror som BIP-kodens x anger: B3X1xx ger B3X101.
 /// </summary>
 public sealed class NumberPattern
 {
@@ -29,9 +30,9 @@ public sealed class NumberPattern
         pattern = pattern.Trim();
         if (Token.Replace(pattern, "").IndexOfAny(['{', '}']) >= 0
             || Token.Matches(pattern).Any(m => m.Groups[2].Success && !IsNumber(m)))
-            throw new FormatException("Mönstret innehåller ett okänt fält. Använd {bip}, {typeid}, {plan}, {plannr}, {rum} och {nr} eller {nr:4}.");
+            throw new FormatException("Mönstret innehåller ett okänt fält. Använd {bip}, {typeid}, {plan}, {plannr}, {rum} och {nr} eller {nr:3}.");
         if (!Token.Matches(pattern).Any(IsNumber))
-            throw new FormatException("Mönstret måste innehålla löpnumret {nr}, till exempel {nr:4}.");
+            throw new FormatException("Mönstret måste innehålla löpnumret {nr}, till exempel {bip}{nr}.");
         return new NumberPattern(pattern);
     }
 
@@ -43,8 +44,12 @@ public sealed class NumberPattern
             "plan" => item.Level,
             "plannr" => LevelNumber(item.Level),
             "rum" => item.Room,
-            _ => number.ToString("D" + (m.Groups[2].Success ? m.Groups[2].Value : "1")),
+            _ => number.ToString("D" + (m.Groups[2].Success ? m.Groups[2].Value : UsesBip ? item.BipDigits.ToString() : "1")),
         });
+
+    /// <summary>Har numret fler siffror efter koden än BIP anger?</summary>
+    public static bool IsOverflow(string value, string code, int digits) =>
+        value.StartsWith(code, StringComparison.OrdinalIgnoreCase) && value.Length - code.Length > digits;
 
     /// <summary>"Plan 10" blir "10". Saknas siffror används hela namnet.</summary>
     public static string LevelNumber(string level)

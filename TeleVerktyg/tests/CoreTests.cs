@@ -125,7 +125,7 @@ public class CoreTests
     [Fact]
     public void TypeID_ar_stabilt_och_ateranvands_inte()
     {
-        var r = TypeIds.Assign([(1, "B", "B3X1", ""), (2, "A", "B3X1", ""), (3, "C", "B3X1", "B3X102"), (4, "D", "H1B1", "B3X109")],
+        var r = TypeIds.Assign([(1, "B", "B3X1", 2, ""), (2, "A", "B3X1", 2, ""), (3, "C", "B3X1", 2, "B3X102"), (4, "D", "H1B1", 2, "B3X109")],
             ["B3X101", "B3X102", "B3X109"]);
         Assert.Equal(("B3X104", "B3X103", "B3X102", "H1B101"), (r[1], r[2], r[3], r[4]));
     }
@@ -138,9 +138,30 @@ public class CoreTests
             Item(1) with { Bip = "B3X1", TypeId = "B3X101" }, Item(2, "Plan 11", 3.6) with { Bip = "B3X1", TypeId = "B3X102" },
             Item(3) with { Bip = "H1B1", TypeId = "H1B101" }, Item(4),
         };
-        var r = Numbering.Assign(items, NumberPattern.Parse("{bip}{nr:4}"), 1, Restart.PerCode, []);
-        Assert.Equal(("B3X10001", "B3X10002", "H1B10001"), (r.Assigned[1], r.Assigned[2], r.Assigned[3]));
+        var r = Numbering.Assign(items, NumberPattern.Parse("{bip}{nr}"), 1, Restart.PerCode, []);
+        Assert.Equal(("B3X101", "B3X102", "H1B101"), (r.Assigned[1], r.Assigned[2], r.Assigned[3]));
         Assert.Equal("saknar BIP-kod", r.Skipped[4]);
+    }
+
+    [Fact]
+    public void Antal_x_styr_antal_siffror_och_x_foljer_aldrig_med()
+    {
+        var c = BipCatalog.Parse("""{"Tele":{"G":{"B3X1xx":{"underkategori":"A"},"B3X2xxx":{"underkategori":"B"},"F3B1xy":{"underkategori":"C"}}}}""");
+        Assert.Equal([("B3X1", 2), ("B3X2", 3), ("F3B1", 2)], c.Entries.Select(e => (e.Code, e.Digits)));
+        Assert.All(Bip.Devices, e => Assert.DoesNotContain('x', e.Code));
+
+        var items = c.Entries.Select((e, i) => Item(i) with { Bip = e.Code, BipDigits = e.Digits });
+        Assert.Equal(["B3X101", "B3X2001", "F3B101"],
+            Numbering.Assign(items, NumberPattern.Parse("{bip}{nr}"), 1, Restart.PerCode, []).Assigned.Values);
+    }
+
+    [Fact]
+    public void Fler_an_99_objekt_ger_unika_nummer()
+    {
+        var items = Enumerable.Range(1, 120).Select(i => Item(i, x: i) with { Bip = "B3X1" });
+        var r = Numbering.Assign(items, NumberPattern.Parse("{bip}{nr}"), 1, Restart.PerCode, []).Assigned;
+        Assert.Equal(("B3X199", "B3X1100", 120), (r[99], r[100], r.Values.Distinct().Count()));
+        Assert.True(NumberPattern.IsOverflow(r[100], "B3X1", 2) && !NumberPattern.IsOverflow(r[99], "B3X1", 2));
     }
 
     [Fact]

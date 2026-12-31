@@ -4,7 +4,7 @@ using System.Text.RegularExpressions;
 namespace TeleVerktyg.Core;
 
 /// <summary>En typbeteckning från bipkoder.se. Code är TypeGroupID, t.ex. B3X1 för datauttag.</summary>
-public sealed record BipEntry(string Key, string Code, string Name, string Group, string BsabWr, bool IsTele)
+public sealed record BipEntry(string Key, string Code, string Name, string Group, string BsabWr, bool IsTele, int Digits = 2)
 {
     public string Label => Code.Length == 0 ? Name : $"{Name} ({Code}) - {Group}";
 }
@@ -36,10 +36,13 @@ public sealed class BipCatalog
                 if (discipline == "El" && !ElGroups.Contains(group.Name)) continue;
                 foreach (var e in group.Value.EnumerateObject())
                 {
-                    // "B3X1xx": xx är löpnumret som sätts i projektet. En post slutar på xy.
-                    var code = Regex.Replace(e.Name.Trim(), "x[xy]$", "");
+                    // Små x är platshållare för löpnumret: xx = två siffror, xxx = tre. Några poster slutar på xy.
+                    // Stort X hör till koden (B3X1 = datauttag).
+                    string placeholder = Regex.Match(e.Name.Trim(), "x+y?$").Value;
+                    var code = e.Name.Trim()[..^placeholder.Length];
                     entries.Add(new BipEntry(e.Name.Trim(), code, Text(e.Value, "underkategori"), group.Name.Trim(),
-                        Text(e.Value, "BSABwr"), discipline == "Tele"));
+                        Text(e.Value, "BSABwr"), discipline == "Tele",
+                        placeholder.Length == 0 ? 2 : placeholder.Length));
                 }
             }
         }
@@ -48,7 +51,7 @@ public sealed class BipCatalog
 
     public BipEntry? ByKey(string key) => Entries.FirstOrDefault(e => e.Key == key);
 
-    /// <summary>Hittar koden i ett TypeID ("B3X101"), ett förekomstnummer ("B3X10001") eller enbart koden.</summary>
+    /// <summary>Hittar koden i ett TypeID ("B3X101"), ett objektnummer ("B3X101") eller enbart koden.</summary>
     public BipEntry? FromId(string id)
     {
         id = id.Trim();
@@ -138,10 +141,10 @@ public static class BipRules
 public static class TypeIds
 {
     /// <summary>
-    /// Ger varje typ TypeID = kod + löpnummer (minst två siffror). Typer som redan har ett TypeID
+    /// Ger varje typ TypeID = kod + löpnummer med så många siffror som koden anger. Typer som redan har ett TypeID
     /// med rätt kod behåller det, och nummer som finns i projektet återanvänds inte.
     /// </summary>
-    public static Dictionary<long, string> Assign(IEnumerable<(long TypeId, string Name, string Code, string Current)> types,
+    public static Dictionary<long, string> Assign(IEnumerable<(long TypeId, string Name, string Code, int Digits, string Current)> types,
         IEnumerable<string> taken)
     {
         var used = new HashSet<string>(taken.Select(t => t.Trim()), StringComparer.OrdinalIgnoreCase);
@@ -156,7 +159,7 @@ public static class TypeIds
             }
             int n = 1;
             string id;
-            do id = t.Code + (n++).ToString("D2"); while (!used.Add(id));
+            do id = t.Code + (n++).ToString("D" + t.Digits); while (!used.Add(id));
             result[t.TypeId] = id;
         }
         return result;

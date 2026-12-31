@@ -23,8 +23,8 @@ public sealed class NumberCommand : TeleCommand
         var all = AllInModel().ToList();
         var typeNames = Params.TypeTextNames(all);
         var w = Options("numrera", "Numrerar med BIP-koder från bipkoder.se. Inget skrivs förrän du har godkänt listan.", "Nästa");
-        var pattern = w.AddText("bipmonster",
-            "Mönster. {bip}{nr:4} ger B3X10001. Fler fält: {typeid} {plan} {plannr} {rum}", "{bip}{nr:4}", s =>
+        var pattern = w.AddText("bipmonster2",
+            "Mönster. {bip}{nr} ger B3X101, B3X102 ... Fler fält: {typeid} {plan} {plannr} {rum}", "{bip}{nr}", s =>
             {
                 try { NumberPattern.Parse(s); return null; }
                 catch (FormatException e) { return e.Message; }
@@ -57,7 +57,7 @@ public sealed class NumberCommand : TeleCommand
 
         var typeIds = TypeIds.Assign(
             typeRows.Where(t => t.Value.Entry != null)
-                .Select(t => (t.Key, t.Value.TypeName, t.Value.Entry!.Code, bip.CurrentTypeId(ofType[t.Key][0]))),
+                .Select(t => (t.Key, t.Value.TypeName, t.Value.Entry!.Code, t.Value.Entry.Digits, bip.CurrentTypeId(ofType[t.Key][0]))),
             ofType.Values.Select(g => bip.CurrentTypeId(g[0])).Concat(SymbolTypeIds(typeIdName)).Where(t => t.Length > 0));
 
         // 2. Numrera objekten. Nummer på allt som inte numreras om är upptagna, även utanför urvalet.
@@ -73,7 +73,8 @@ public sealed class NumberCommand : TeleCommand
             long type = f.Symbol.Id.Value;
             return new NumberItem(f.Id.Value, place.Level, place.LevelElevationFeet * Devices.MetresPerFoot, place.Room,
                 (p?.X ?? 0) * Devices.MetresPerFoot, (p?.Y ?? 0) * Devices.MetresPerFoot,
-                typeRows[type].Entry?.Code ?? "", typeIds.GetValueOrDefault(type, ""));
+                typeRows[type].Entry?.Code ?? "", typeIds.GetValueOrDefault(type, ""),
+                typeRows[type].Entry?.Digits ?? 2);
         });
         var result = Numbering.Assign(items, NumberPattern.Parse(pattern()), (int)start(),
             Restarts.First(r => r.Name == restart()).Value, taken);
@@ -92,6 +93,13 @@ public sealed class NumberCommand : TeleCommand
             + (writes.Count > numberWrites ? $" TypeID och BSABwr: {writes.Count - numberWrites} värden uppdateras." : "")
             + (result.Skipped.Count > 0 ? $" {result.Skipped.Count} objekt får inget nummer." : "")
             + (inScope.Count > toNumber.Count ? $" {inScope.Count - toNumber.Count} har redan nummer och lämnas orörda." : "");
+        // Fler objekt än löpnumret rymmer: numren blir en siffra längre, säg till om det.
+        var full = toNumber.Where(f => typeRows[f.Symbol.Id.Value].Entry is { } e
+                && result.Assigned.GetValueOrDefault(f.Id.Value) is { } v && NumberPattern.IsOverflow(v, e.Code, e.Digits))
+            .Select(f => typeRows[f.Symbol.Id.Value].Entry!.Code).Distinct().ToList();
+        if (full.Count > 0 && pattern().Trim() == "{bip}{nr}")
+            summary += $" Obs: {string.Join(", ", full)} har fler objekt än löpnumret rymmer, så de sista får en siffra extra. "
+                + "Använd {bip}{nr:3} om alla ska ha tre siffror.";
         var byId = toNumber.ToDictionary(f => f.Id.Value);
         var rows = result.Skipped.Select(s => Row(s.Key, $"({s.Value})"))
             .Concat(result.Assigned.Select(a => Row(a.Key, a.Value))).ToList();
