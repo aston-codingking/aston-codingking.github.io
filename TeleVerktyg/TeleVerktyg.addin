@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>TeleVerktyg</Name>
+    <Assembly>TeleVerktyg\TeleVerktyg.dll</Assembly>
+    <AddInId>6d0b8a3e-5f0f-4a7c-9c1e-2b7a4d91e2f5</AddInId>
+    <FullClassName>TeleVerktyg.App</FullClassName>
+    <VendorId>TELEVERKTYG</VendorId>
+    <VendorDescription>Verktyg för teleprojektering</VendorDescription>
+  </AddIn>
+</RevitAddIns>
