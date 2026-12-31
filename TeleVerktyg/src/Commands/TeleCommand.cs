@@ -44,14 +44,14 @@ public abstract class TeleCommand : IExternalCommand
     /// <summary>Returnerar false om användaren avbröt.</summary>
     protected abstract bool Run();
 
-    protected OptionsWindow Options(string key, string intro, string okText)
+    protected OptionsWindow Options(string key, string intro, string okText, bool scope = true)
     {
         var categories = Devices.Categories(Doc);
         if (categories.All(c => c.Count == 0))
             throw new UserException("Modellen innehåller inga objekt i de kategorier som TeleVerktyg läser.");
         var w = new OptionsWindow(Owner, key, Title, intro, okText);
         w.AddCategories(categories);
-        w.AddScope(UiDoc.Selection.GetElementIds().Count > 0);
+        if (scope) w.AddScope(UiDoc.Selection.GetElementIds().Count > 0);
         return w;
     }
 
@@ -77,16 +77,37 @@ public abstract class TeleCommand : IExternalCommand
         return w.Action;
     }
 
-    protected void Write(string parameter, IReadOnlyDictionary<long, object> values)
+    /// <summary>
+    /// Rödmarkerar efter att nummer har skrivits. Ett fel får inte avbryta kommandot,
+    /// eftersom Revit då ångrar även det som redan är skrivet.
+    /// </summary>
+    protected void TryMarkRed(List<BuiltInCategory> categories, string parameter)
+    {
+        try { MarkRed(categories, parameter); }
+        catch (Exception e) when (e is UserException or Autodesk.Revit.Exceptions.ApplicationException)
+        {
+            TaskDialog.Show(Title, "Vyn kunde inte rödmarkeras. Nummer som har skrivits finns kvar.\n\n" + e.Message);
+        }
+    }
+
+    protected void MarkRed(List<BuiltInCategory> categories, string parameter)
+    {
+        var sample = AllInModel().Where(f => categories.Contains(f.Category.BuiltInCategory))
+            .SelectMany(f => f.GetParameters(parameter)).FirstOrDefault(p => p.StorageType == StorageType.String)
+            ?? throw new UserException($"Inget av objekten har parametern \"{parameter}\".");
+        if (RedFilter.TurnOn(Doc.ActiveView, categories, sample) is { } note) TaskDialog.Show(Title, note);
+    }
+
+    protected void Write(IEnumerable<ParamWrite> writes)
     {
         if (Doc.IsReadOnly) throw new UserException("Modellen är skrivskyddad.");
-        var (written, skipped) = Params.Write(Doc, Title, parameter, values);
+        var (written, skipped) = Params.Write(Doc, Title, writes);
         var dialog = new TaskDialog(Title)
         {
-            MainInstruction = $"{written} objekt uppdaterade",
+            MainInstruction = $"{written} värden skrivna",
             MainContent = skipped.Count == 0
                 ? "Ångra med Ctrl+Z om det inte blev rätt."
-                : $"{skipped.Count} objekt hoppades över. Visa detaljer för orsak.",
+                : $"{skipped.Count} värden hoppades över. Visa detaljer för orsak.",
         };
         if (skipped.Count > 0) dialog.ExpandedContent = string.Join("\n", skipped.Take(50));
         dialog.Show();

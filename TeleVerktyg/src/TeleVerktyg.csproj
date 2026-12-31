@@ -7,7 +7,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <DebugType>embedded</DebugType>
     <GenerateDependencyFile>false</GenerateDependencyFile>
   </PropertyGroup>
@@ -15,6 +15,7 @@
     <!-- Bara för kompilering. Revit har egna kopior av API-filerna. -->
     <PackageReference Include="Nice3point.Revit.Api.RevitAPI" Version="2025.0.2" ExcludeAssets="runtime" PrivateAssets="all" />
     <PackageReference Include="Nice3point.Revit.Api.RevitAPIUI" Version="2025.0.2" ExcludeAssets="runtime" PrivateAssets="all" />
+    <EmbeddedResource Include="Data/bip.json" LogicalName="bip.json" />
     <EmbeddedResource Include="Icons/*.png" LogicalName="%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>

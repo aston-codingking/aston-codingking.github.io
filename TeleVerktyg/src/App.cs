@@ -18,12 +18,14 @@ public sealed class App : IExternalApplication
         var panel = application.CreateRibbonPanel(Tab, "TeleVerktyg");
         AddButton<NumberCommand>(panel, "Numrera\nuttag", "numrera",
             "Numrerar uttag och apparater per plan och rum. Du får se resultatet innan något skrivs.");
+        AddButton<MarkCommand>(panel, "Rödmarkera\nutan nummer", "rod",
+            "Färgar objekt utan nummer röda i den aktiva vyn. Klicka igen för att ta bort färgen.");
         AddButton<CheckCommand>(panel, "Kontrollera", "kontroll",
             "Hittar objekt utan nummer, dubbletter, objekt utan rum och objekt som ligger ovanpå varandra.");
         AddButton<CableCommand>(panel, "Kabel-\nlängder", "kabel",
             "Uppskattar kabellängd från varje uttag till närmaste rack och varnar för för långa länkar.");
         AddButton<QuantityCommand>(panel, "Mängd-\nförteckning", "mangd",
-            "Räknar apparater, stegar och rör och exporterar till Excel (CSV).");
+            "Räknar apparater, kablar, stegar och rör och exporterar till Excel (CSV).");
         return Result.Succeeded;
     }
 

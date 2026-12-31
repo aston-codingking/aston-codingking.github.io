@@ -2,42 +2,47 @@ using System.Text.RegularExpressions;
 
 namespace TeleVerktyg.Core;
 
-public enum Restart { Never, PerLevel, PerRoom }
+public enum Restart { Never, PerLevel, PerRoom, PerCode }
 
 /// <summary>Ett objekt att numrera. Koordinater i meter.</summary>
-public sealed record NumberItem(long Id, string Level, double LevelElevation, string Room, double X, double Y);
+public sealed record NumberItem(long Id, string Level, double LevelElevation, string Room, double X, double Y,
+    string Bip = "", string TypeId = "");
 
-public sealed record NumberResult(Dictionary<long, string> Assigned, List<long> WithoutRoom);
+public sealed record NumberResult(Dictionary<long, string> Assigned, Dictionary<long, string> Skipped);
 
 /// <summary>
-/// Mönster med fälten {plan}, {plannr}, {rum} och {nr}. {nr:3} ger 001, 002 ...
+/// Mönster med fälten {bip}, {typeid}, {plan}, {plannr}, {rum} och {nr}. {nr:4} ger 0001, 0002 ...
 /// </summary>
 public sealed class NumberPattern
 {
-    private static readonly Regex Token = new(@"\{(plan|plannr|rum|nr)(?::([1-9]))?\}", RegexOptions.IgnoreCase);
+    private static readonly Regex Token = new(@"\{(bip|typeid|plan|plannr|rum|nr)(?::([1-9]))?\}", RegexOptions.IgnoreCase);
     private readonly string _pattern;
 
     private NumberPattern(string pattern) => _pattern = pattern;
 
     public bool UsesRoom => _pattern.Contains("{rum}", StringComparison.OrdinalIgnoreCase);
 
+    public bool UsesBip => Token.Matches(_pattern).Any(m => m.Groups[1].Value.ToLowerInvariant() is "bip" or "typeid");
+
     public static NumberPattern Parse(string pattern)
     {
         pattern = pattern.Trim();
         if (Token.Replace(pattern, "").IndexOfAny(['{', '}']) >= 0
             || Token.Matches(pattern).Any(m => m.Groups[2].Success && !IsNumber(m)))
-            throw new FormatException("Mönstret innehåller ett okänt fält. Använd {plan}, {plannr}, {rum} och {nr} eller {nr:3}.");
+            throw new FormatException("Mönstret innehåller ett okänt fält. Använd {bip}, {typeid}, {plan}, {plannr}, {rum} och {nr} eller {nr:4}.");
         if (!Token.Matches(pattern).Any(IsNumber))
-            throw new FormatException("Mönstret måste innehålla löpnumret {nr}, till exempel {nr:3}.");
+            throw new FormatException("Mönstret måste innehålla löpnumret {nr}, till exempel {nr:4}.");
         return new NumberPattern(pattern);
     }
 
-    public string Format(string level, string room, int number) => Token.Replace(_pattern, m =>
+    public string Format(NumberItem item, int number) => Token.Replace(_pattern, m =>
         m.Groups[1].Value.ToLowerInvariant() switch
         {
-            "plan" => level,
-            "plannr" => LevelNumber(level),
-            "rum" => room,
+            "bip" => item.Bip,
+            "typeid" => item.TypeId,
+            "plan" => item.Level,
+            "plannr" => LevelNumber(item.Level),
+            "rum" => item.Room,
             _ => number.ToString("D" + (m.Groups[2].Success ? m.Groups[2].Value : "1")),
         });
 
@@ -62,7 +67,7 @@ public static class Numbering
     {
         var used = new HashSet<string>(taken.Select(t => t.Trim()), StringComparer.OrdinalIgnoreCase);
         var assigned = new Dictionary<long, string>();
-        var withoutRoom = new List<long>();
+        var skipped = new Dictionary<long, string>();
         var next = new Dictionary<(string, string), int>();
 
         var ordered = items
@@ -76,23 +81,26 @@ public static class Numbering
 
         foreach (var item in ordered)
         {
-            if (item.Room.Length == 0 && pattern.UsesRoom)
+            string? reason = item.Bip.Length == 0 && pattern.UsesBip ? "saknar BIP-kod"
+                : item.Room.Length == 0 && pattern.UsesRoom ? "hittar inget rum" : null;
+            if (reason != null)
             {
-                withoutRoom.Add(item.Id);
+                skipped[item.Id] = reason;
                 continue;
             }
             var key = restart switch
             {
                 Restart.PerLevel => (item.Level, ""),
+                Restart.PerCode => (item.Bip, ""),
                 Restart.PerRoom => (item.Level, item.Room),
                 _ => ("", ""),
             };
             int number = next.GetValueOrDefault(key, start);
             string value;
-            do value = pattern.Format(item.Level, item.Room, number++); while (!used.Add(value));
+            do value = pattern.Format(item, number++); while (!used.Add(value));
             next[key] = number;
             assigned[item.Id] = value;
         }
-        return new NumberResult(assigned, withoutRoom);
+        return new NumberResult(assigned, skipped);
     }
 }

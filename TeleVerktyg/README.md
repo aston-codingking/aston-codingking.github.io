@@ -1,13 +1,14 @@
 # TeleVerktyg för Revit 2025
 
-Tillägg för teleprojektering. Lägger till fliken **Tele** i Revit med fyra knappar.
+Tillägg för teleprojektering. Lägger till fliken **Tele** i Revit med fem knappar.
 
 | Knapp | Vad den gör |
 |---|---|
-| **Numrera uttag** | Numrerar plan för plan och rum för rum enligt ett eget mönster, t.ex. `{plannr}-{nr:3}` → `10-001`. Upptagna nummer hoppas över. Du godkänner listan innan något skrivs. |
+| **Numrera uttag** | Numrerar med BIP-koder från bipkoder.se, t.ex. `B3X10001` för ett datauttag. Du kontrollerar koden för varje familjetyp och godkänner listan innan något skrivs. |
+| **Rödmarkera utan nummer** | Färgar objekt utan nummer röda i den aktiva vyn. Färgen försvinner när objektet får ett nummer. Klicka igen för att ta bort markeringen. |
 | **Kontrollera** | Hittar objekt utan nummer, dubblettnummer, objekt utan rum och likadana objekt ovanpå varandra. |
 | **Kabellängder** | Uppskattar längden från varje uttag till närmaste rack och varnar över 90 m (går att ändra). Kan skriva längden till en parameter. |
-| **Mängdförteckning** | Antal per plan och typ, eventuellt per rum och fas, samt meter kabelstege och rör. |
+| **Mängdförteckning** | Antal apparater samt meter kabel, kabelstege och rör, per plan och typ och eventuellt per rum och fas. Har kolumner för BIP-kod och BSABwr. |
 
 Alla resultat kan sorteras, exporteras till Excel (CSV) och visas i modellen.
 
@@ -21,10 +22,26 @@ Alla resultat kan sorteras, exporteras till Excel (CSV) och visas i modellen.
 Manuellt: kopiera `TeleVerktyg.addin` och mappen `TeleVerktyg` till `%AppData%\Autodesk\Revit\Addins\2025`.
 Ta bort samma två för att avinstallera.
 
+## BIP-koder
+
+- **Typ:** `B3X101` = kod `B3X1` (datauttag) + löpnummer `01`. Alla uttag av samma familjetyp har samma TypeID. Skrivs till parametern `TypeID` om projektet har den. `BSABwr` fylls i på samma sätt.
+- **Enskilt objekt:** `B3X10001` = kod + fyrsiffrigt löpnummer. Skrivs till Mark eller den parameter du väljer.
+- Koden hämtas i första hand från TypeID i modellen, sedan från ditt sparade val och sist som ett förslag utifrån familjens namn.
+- Typer utan kod numreras inte. BIP saknar till exempel en egen kod för trådlösa accesspunkter, så där väljer du själv.
+- Listan hämtas från bipkoder.se högst en gång i veckan. Utan nätverk används den senast hämtade eller den som följer med.
+
+## Kabelmängder
+
+Välj i **Mängdförteckning** om kablarna ska uppskattas från rack som du pekar ut eller hämtas från elkretsar i modellen.
+Skriv kabeltyp per kategori, eller läs den från en parameter. Uppskattningen räknar en kabel från varje apparat till racket.
+Slingor, t.ex. brandlarm, blir därför för långa. Använd elkretsar för dem.
+
 ## Bra att veta
 
+- **Rödmarkeringen** är ett vyfilter med namnet "TeleVerktyg - saknar nummer". Styrs vyns filter av en vymall frågar tillägget innan mallen ändras.
+
 - **Rum** söks i din modell, sedan i länkade modeller (t.ex. A-modellen, som måste vara inläst) och sist bland Spaces.
-- **Mönsterfält:** `{plan}` planets namn, `{plannr}` första talet i plannamnet, `{rum}` rumsnummer, `{nr}` löpnummer, `{nr:3}` löpnummer med tre siffror.
+- **Mönsterfält:** `{bip}` BIP-kod, `{typeid}` TypeID, `{plan}` planets namn, `{plannr}` första talet i plannamnet, `{rum}` rumsnummer, `{nr}` löpnummer, `{nr:4}` löpnummer med fyra siffror.
 - **Kabellängden är en uppskattning:** upp till kanalisationen, vinkelrätt längs modellens x- och y-axlar, ned till racket, plus påslag och reserv. Den följer inte ritade stegar. Står huset snett mot axlarna blir längden för lång.
 - Rivna objekt och objekt i alternativa designförslag tas inte med.
 - Objekt som en kollega har lånat, eller som ligger i grupper med låst parameter, hoppas över och redovisas.

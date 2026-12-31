@@ -1,0 +1,2042 @@
+{
+ "Tele": {
+  "Adaptrar i datanät": {
+   "J3T3xx": {
+    "underkategori": "Adapter fibertranceiver",
+    "BSABwr": "SFG.22",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   }
+  },
+  "Allmänt ledningsnät": {
+   "B3K3xx": {
+    "underkategori": "Kopplingspanel",
+    "BSABwr": "TGD.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "B3X1xx": {
+    "underkategori": "Datauttag",
+    "BSABwr": "TGD.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "B3X2xx": {
+    "underkategori": "Teleuttag",
+    "BSABwr": "TFE",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "B3X3xx": {
+    "underkategori": "Fiberuttag",
+    "BSABwr": "TGD.3",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "B3X4xx": {
+    "underkategori": "Spridningsplint",
+    "BSABwr": "SDC.32",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1,7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Antenn, kabel-TV": {
+   "F2K1xx": {
+    "underkategori": "Centralutrustning",
+    "BSABwr": "TFC.228",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F2P1xx": {
+    "underkategori": "Mottagare",
+    "BSABwr": "TFC.221",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F2T1xx": {
+    "underkategori": "Antenn",
+    "BSABwr": "TFC.225",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F2T2xx": {
+    "underkategori": "Förstärkare",
+    "BSABwr": "TFC.222",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F2X1xx": {
+    "underkategori": "Uttag",
+    "BSABwr": "TFC.224",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Bildöverföring, ITV": {
+   "F3B1xx": {
+    "underkategori": "Kameraenhet för TV-övervakning",
+    "BSABwr": "TFC.213",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "F3B1xy": {
+    "underkategori": "Kameraenhet i videokonferenssystem ",
+    "BSABwr": "TFC.232",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "F3C1xx": {
+    "underkategori": "Bildlagringsenhet",
+    "BSABwr": "TFC.216",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F3K1xx": {
+    "underkategori": "Centralenhet",
+    "BSABwr": "TFC.231",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F3K2xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TFC.211",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP (från F3K1xx)",
+    "synonyme": "",
+    "version": "3.0.2"
+   },
+   "F3K3xx": {
+    "underkategori": "Videoväxel",
+    "BSABwr": "TFC.2111",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F3P1xx": {
+    "underkategori": "Display",
+    "BSABwr": "TFC.5",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 3.0.2",
+    "synonyme": "",
+    "version": "3.0.2"
+   },
+   "F3P2xx": {
+    "underkategori": "Projektor",
+    "BSABwr": "TFC.33",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F3S1xx": {
+    "underkategori": "Manöverpanel",
+    "BSABwr": "TFC.212",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F3P3xx": {
+    "underkategori": "Projektionsdukar",
+    "BSABwr": "TFC.351",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F3P4xx": {
+    "underkategori": "Monitor",
+    "BSABwr": "TFC.352",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F3P5xx": {
+    "underkategori": "Mottagare (display)",
+    "BSABwr": "TFC.214",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP 3.0.2 (från F3P1xx)",
+    "synonyme": "",
+    "version": "3.0.2"
+   },
+   "F3X1xx": {
+    "underkategori": "Uttag",
+    "BSABwr": "TFC.116",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Bokning": {
+   "C6K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TEB.6",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C6S1xx": {
+    "underkategori": "Manöverenhet",
+    "BSABwr": "TEB.6",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Brandlarm": {
+   "H1B1xx": {
+    "underkategori": "Rökdetektor",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B2xx": {
+    "underkategori": "Värmedetektor",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B3xx": {
+    "underkategori": "Flersensordetektor (Multidetektor)",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B4xx": {
+    "underkategori": "Samplande detektor",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B5xx": {
+    "underkategori": "Rökdetektor med larmdon",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B6xx": {
+    "underkategori": "Gasdetektor",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B7xx": {
+    "underkategori": "Linjerökdetektor",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B8xx": {
+    "underkategori": "Gränslägesbrytare",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1B9xx": {
+    "underkategori": "Detektor, övrig",
+    "BSABwr": "TBB.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TBB.111",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H1K4xx": {
+    "underkategori": "Brandlarmcentral",
+    "BSABwr": "TBB.111",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP 3.0.2 (från H1K1xx)",
+    "synonyme": "",
+    "version": "3.0.2"
+   },
+   "H1K2xx": {
+    "underkategori": "Undercentral",
+    "BSABwr": "TBB.113",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1S3xx": {
+    "underkategori": "Brandförsvarstablåer",
+    "BSABwr": "TBB.1141",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H1P2xx": {
+    "underkategori": "Larmdon",
+    "BSABwr": "TBB.116",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1S1xx": {
+    "underkategori": "Larmtryckknapp",
+    "BSABwr": "TBB.1141",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H1S4xx": {
+    "underkategori": "Larmlagringstablå ",
+    "BSABwr": "TBB.114",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 3.0 (tidigare Manöverpanel)",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H1Q1xx": {
+    "underkategori": "Adressenhet",
+    "BSABwr": "TBB.154",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H1Q2xx": {
+    "underkategori": "I/O-enhet (styrenhet)",
+    "BSABwr": "TBB.113",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H1X4xx": {
+    "underkategori": "Spridningsplint",
+    "BSABwr": "SDC.32",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H1W8xx": {
+    "underkategori": "Samplingsrör",
+    "BSABwr": "TBB.122",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H1K3xx": {
+    "underkategori": "Filter",
+    "BSABwr": "TBB.112",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H1P5xx": {
+    "underkategori": "Akustiska larmdon",
+    "BSABwr": "TBB.1161",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H1P3xx": {
+    "underkategori": "Optiskt larmdon",
+    "BSABwr": "TBB.1162",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9P4xx": {
+    "underkategori": "Apparater i vätskelarmsystem",
+    "BSABwr": "TBB.82",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 2.0",
+    "synonyme": "",
+    "version": "2.0"
+   },
+   "H1P4xx": {
+    "underkategori": "Brandinformationstablå ",
+    "BSABwr": "TBB.1182",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Gaslarm": {
+   "H9P1xx": {
+    "underkategori": "Larmpanel för gas",
+    "BSABwr": "TBB.6",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0.3",
+    "synonyme": "",
+    "version": "3.0.3"
+   }
+  },
+  "Centrala dataresurser": {
+   "J1K1xx": {
+    "underkategori": "Centralenhet/Server",
+    "BSABwr": "SFB",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Apparater i entrésignalsystem": {
+   "C1S2xx": {
+    "underkategori": "Anropsapparat",
+    "BSABwr": "TEB.112",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "C1S1xx": {
+    "underkategori": "Manöverapparat",
+    "BSABwr": "TEB.11",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "C4S2xx": {
+    "underkategori": "Upptagetmarkering",
+    "BSABwr": "TEB.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Inbrottslarm": {
+   "H2B1xx": {
+    "underkategori": "Magnetkontakt",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2B2xx": {
+    "underkategori": "Rörelsedetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2B3xx": {
+    "underkategori": "Glaskrossdetektor, Analysatorenhet",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H2B4xx": {
+    "underkategori": "Vibrationsdetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2B5xx": {
+    "underkategori": "Låskolvskontakt och mikrobrytare",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 1.5 (Tidigare Trampdetektor)",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H2B6xx": {
+    "underkategori": "Seismisk detektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2B7xx": {
+    "underkategori": "Kapacitansdetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2B8xx": {
+    "underkategori": "Ljusdetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2B9xx": {
+    "underkategori": "Detektor, övrig (t ex trampdetektor, foliedetektor, tråddetektor)",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H2K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TBB.21",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2K2xx": {
+    "underkategori": "Undercentral",
+    "BSABwr": "TBB.22",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2K3xx": {
+    "underkategori": "Överföringsutrustning",
+    "BSABwr": "TBB.26",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2P2xx": {
+    "underkategori": "Akustiskt larmdon",
+    "BSABwr": "TBB.25",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2P3xx": {
+    "underkategori": "Optiskt larmdon",
+    "BSABwr": "TBB.25",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2S1xx": {
+    "underkategori": "Manöverenhet",
+    "BSABwr": "TBB.23",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2S3xx": {
+    "underkategori": "Förbikopplare",
+    "BSABwr": "TBB.231",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H2Q1xx": {
+    "underkategori": "Adressenhet",
+    "BSABwr": "TBB.282",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H2Q2xx": {
+    "underkategori": "I/O-enhet (styrenhet)",
+    "BSABwr": "TBB.281",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   }
+  },
+  "Interntelefon": {
+   "E3K3xx": {
+    "underkategori": "Växel, intern",
+    "BSABwr": "TFE.212",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "E3K4xx": {
+    "underkategori": "Basstation, intern",
+    "BSABwr": "TFE.32",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "E3P2xx": {
+    "underkategori": "Apparat, intern",
+    "BSABwr": "TFE.4123",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "E3K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TFE.721",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "E3P3xx": {
+    "underkategori": "Anropsapparat",
+    "BSABwr": "TFE.722",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Kallelsesignal": {
+   "C2K1xx": {
+    "underkategori": "Centralenhet",
+    "BSABwr": "TEB.21",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C2K2xx": {
+    "underkategori": "Undercentral",
+    "BSABwr": "TEB.21",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C2P1xx": {
+    "underkategori": "Display",
+    "BSABwr": "TEB.23",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C2S1xx": {
+    "underkategori": "Manöverapparat",
+    "BSABwr": "TEB.22",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C2S2xx": {
+    "underkategori": "Anropsapparat",
+    "BSABwr": "TEB.222",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Kommunikationsenheter": {
+   "J2K3xx": {
+    "underkategori": "Switch",
+    "BSABwr": "SFF.3",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "J2K4xx": {
+    "underkategori": "Router",
+    "BSABwr": "SFF.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "J2K5xx": {
+    "underkategori": "Modem",
+    "BSABwr": "SFF.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   }
+  },
+  "Kösignal": {
+   "C5K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TEB.41",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C5P2xx": {
+    "underkategori": "Nummertablå",
+    "BSABwr": "TEB.431",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C5S1xx": {
+    "underkategori": "Manöverapparat",
+    "BSABwr": "TEB.42",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C5S3xx": {
+    "underkategori": "Biljettautomat",
+    "BSABwr": "TEB.44",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Ljuddistribution": {
+   "F1K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TFC.111",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F1P2xx": {
+    "underkategori": "Högtalare",
+    "BSABwr": "TFC.115",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F1S1xx": {
+    "underkategori": "Manöverapparat (Prator)",
+    "BSABwr": "TFC.112",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F1T2xx": {
+    "underkategori": "Förstärkare",
+    "BSABwr": "TFC.113",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "F1B1xx": {
+    "underkategori": "Mikrofon",
+    "BSABwr": "TFC.114",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F1X1xx": {
+    "underkategori": "Uttag",
+    "BSABwr": "TFC.116",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Lokala dataresurser": {
+   "J4K1xx": {
+    "underkategori": "Lokal dator/klientdator",
+    "BSABwr": "SFB.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Nödsignal": {
+   "H5K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TBB.31",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H5P2xx": {
+    "underkategori": "Larmdon",
+    "BSABwr": "TBB.35",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H5S1xx": {
+    "underkategori": "Manöverapparat",
+    "BSABwr": "TBB.33",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H5S2xx": {
+    "underkategori": "Anropsapparat",
+    "BSABwr": "TBB.331",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Passerkontroll": {
+   "H4B1xx": {
+    "underkategori": "Kodläsare",
+    "BSABwr": "TBC.431",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H4K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TBC.41",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H4K2xx": {
+    "underkategori": "Undercentral",
+    "BSABwr": "TBC.42",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "H4S1xx": {
+    "underkategori": "Manöverapparat (Manöverpanel)",
+    "BSABwr": "TBC.43",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H4S2xx": {
+    "underkategori": "Öppnaknapp (Tryckknapp)",
+    "BSABwr": "TBC.111",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H4Q2xx": {
+    "underkategori": "I/O-enhet",
+    "BSABwr": "TBC.44",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H4P3xx": {
+    "underkategori": "Optiskt larmdon",
+    "BSABwr": "TBC.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H4X1xx": {
+    "underkategori": "Eltryckeslås",
+    "BSABwr": "TBC.4",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "H4X4xx": {
+    "underkategori": "Dörrcentraler",
+    "BSABwr": "TBC.44",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H4X5xx": {
+    "underkategori": "Elslutbleck för fallås",
+    "BSABwr": "TBC.141",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H4X6xx": {
+    "underkategori": "Elslutbleck för regellås",
+    "BSABwr": "TBC.142",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H4B5xx": {
+    "underkategori": "Mikrobrytare",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Personsökning": {
+   "C3P2xx": {
+    "underkategori": "Mottagare",
+    "BSABwr": "TEB.5161",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C3S1xx": {
+    "underkategori": "Manöverapparat",
+    "BSABwr": "TEB.511",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C3S3xx": {
+    "underkategori": "Kodgivare",
+    "BSABwr": "TEB.515",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C3T1xx": {
+    "underkategori": "Antenn",
+    "BSABwr": "TEB.513",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "C3T3xx": {
+    "underkategori": "Sändare",
+    "BSABwr": "TEB.512",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Porttelefon": {
+   "E2B1xx": {
+    "underkategori": "Porttelefon",
+    "BSABwr": "TFE.424",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "E2K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TFE.421",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "E2S1xx": {
+    "underkategori": "Manöverapparat",
+    "BSABwr": "TFE.423",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Telefon": {
+   "E1K3xx": {
+    "underkategori": "Växel, allmän",
+    "BSABwr": "TFE.211",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "E1K4xx": {
+    "underkategori": "Basstation, allmän",
+    "BSABwr": "TFE.31",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "E1P2xx": {
+    "underkategori": "Apparat, allmän",
+    "BSABwr": "TFE.4121",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Tidgivning": {
+   "G1K1xx": {
+    "underkategori": "Centralapparat/Huvudur",
+    "BSABwr": "TEC.11",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "G1K2xx": {
+    "underkategori": "Undercentral",
+    "BSABwr": "TEC.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "G1P2xx": {
+    "underkategori": "Sekundärur",
+    "BSABwr": "TEC.13",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Utrymningslarm": {
+   "H6P2xx": {
+    "underkategori": "Larmdon",
+    "BSABwr": "TBB.54",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "H6K1xx": {
+    "underkategori": "Centralapparater",
+    "BSABwr": "TBB.51",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H6K2xx": {
+    "underkategori": "Manöverpanel(utrymningsmikrofon)",
+    "BSABwr": "TBB.52",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H6S1xx": {
+    "underkategori": "Larmknappar",
+    "BSABwr": "TBB.53",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "(när dessa inte ingår i brandlarmet). Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H6P3xx": {
+    "underkategori": "Akustiska Larmdon",
+    "BSABwr": "TBB.541",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H6P4xx": {
+    "underkategori": "Optiska Larmdon",
+    "BSABwr": "TBB.542",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "H6P5xx": {
+    "underkategori": "Högtalare",
+    "BSABwr": "TBB.55",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Apparater i mobiltelefonsystem": {
+   "F6K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TFE.531",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F6T1xx": {
+    "underkategori": "Antenn",
+    "BSABwr": "TFE.533",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F6T3xx": {
+    "underkategori": "Repeater",
+    "BSABwr": "TFE.532",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F6P2xx": {
+    "underkategori": "Apparater, allmän",
+    "BSABwr": "TFE.53",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F6K6xx": {
+    "underkategori": "Fördelare",
+    "BSABwr": "TFE.534",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev TypeID i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "F6K7xx": {
+    "underkategori": "Avtappare",
+    "BSABwr": "TFE.534",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny TypeID i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Hisstelefon": {
+   "E4K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TFE.711",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "E4P2xx": {
+    "underkategori": "Apparat",
+    "BSABwr": "TFE.712",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Mätare": {
+   "D2S3xx": {
+    "underkategori": "Elektrisk våg",
+    "BSABwr": "UG",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   }
+  },
+  "Integrerade Säkerhetssystem": {
+   "H9Q1xx": {
+    "underkategori": "Adressenhet",
+    "BSABwr": "TBB.282",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9P2xx": {
+    "underkategori": "Akustiskt larmdon",
+    "BSABwr": "TBB.25",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9K1xx": {
+    "underkategori": "Centralapparat",
+    "BSABwr": "TBB.21",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B9xx": {
+    "underkategori": "Detektor, övrig (t ex trampdetektor, foliedetektor, tråddetektor)",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9S3xx": {
+    "underkategori": "Förbikopplare",
+    "BSABwr": "TBB.231",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B3xx": {
+    "underkategori": "Glaskrossdetektor, Analysatorenhet",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9Q2xx": {
+    "underkategori": "I/O-enhet (styrenhet)",
+    "BSABwr": "TBB.282",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B7xx": {
+    "underkategori": "Kapacitansdetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B8xx": {
+    "underkategori": "Ljusdetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B5xx": {
+    "underkategori": "Låskolvskontakt och mikrobrytare",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B1xx": {
+    "underkategori": "Magnetkontakt",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9S1xx": {
+    "underkategori": "Manöverenhet",
+    "BSABwr": "TBB.23",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9P3xx": {
+    "underkategori": "Optiskt larmdon",
+    "BSABwr": "TBB.25",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B2xx": {
+    "underkategori": "Rörelsedetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B6xx": {
+    "underkategori": "Seismisk detektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9K2xx": {
+    "underkategori": "Undercentral",
+    "BSABwr": "TBB.22",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9B4xx": {
+    "underkategori": "Vibrationsdetektor",
+    "BSABwr": "TBB.24",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9K3xx": {
+    "underkategori": "Överföringsutrustning",
+    "BSABwr": "TBB.26",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "H9K8xx": {
+    "underkategori": "Larmbox",
+    "BSABwr": "TBB.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  },
+  "Radiokommunikation": {
+   "F5T1xx": {
+    "underkategori": "Antenn",
+    "BSABwr": "TFD.17",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Systemkomponenter, program m m i bussystem": {
+   "D0K4xx": {
+    "underkategori": "Gränssnittsenhet, Router",
+    "BSABwr": "SGE.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7 (OBS: andra tecknet är en nolla)",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "D0K6xx": {
+    "underkategori": "Gränssnittsenhet, Gateway",
+    "BSABwr": "SGE.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7 (OBS: andra tecknet är en nolla)",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "D1K3xx": {
+    "underkategori": "Digitalingång, KNX-system",
+    "BSABwr": "SGC.111",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "GA6xx": {
+    "underkategori": "Strömförsörjningsaggregat",
+    "BSABwr": "SGB.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "D1P1xx": {
+    "underkategori": "Displayer med signal- och manövertablåer",
+    "BSABwr": "SGD.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "D0K7xx": {
+    "underkategori": "Spjällmodul för att hantera spjällmotorer",
+    "BSABwr": "SGE.12",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.8 (OBS: andra tecknet är en nolla)",
+    "synonyme": "",
+    "version": "1.8"
+   }
+  },
+  "Givare, vakter m m i elsystem": {
+   "D2B9xx": {
+    "underkategori": "Närvarodetektor, KNX-system",
+    "BSABwr": "SLF.22",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Branddörrkontroll": {
+   "H7S2xx": {
+    "underkategori": "Branddörrstängningsknapp",
+    "BSABwr": "TKB.42",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 1.7 (Tidgare: H1S2xx)",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "H7S5xx": {
+    "underkategori": "Manöverpanel röklucka",
+    "BSABwr": "TKB.621",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   },
+   "H7B1xx": {
+    "underkategori": "Magnetkontakt för branddörr",
+    "BSABwr": "TKB.43",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Överfallslarm": {
+   "H3S1xx": {
+    "underkategori": "Manöverenhet, larmknapp",
+    "BSABwr": "TBB.23",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Kanalisation, förläggningsmaterial": {
+   "UA3xx": {
+    "underkategori": "Telestativ",
+    "BSABwr": "SBK.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Flyttat från EL till Tele i BIP 2.1",
+    "synonyme": "",
+    "version": "2.1"
+   },
+   "UH3xx": {
+    "underkategori": "Teleskåp",
+    "BSABwr": "SBK.3",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 2.1",
+    "synonyme": "",
+    "version": "2.1"
+   }
+  },
+  "Överordnat manöver- och presentationssystem": {
+   "D3K1xx": {
+    "underkategori": "Centralapparater ",
+    "BSABwr": "TBK.61",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "D3A1xx": {
+    "underkategori": "Manöverpaneler (pekskärm) ",
+    "BSABwr": "TBK.621",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   }
+  }
+ },
+ "El": {
+  "Kablar": {
+   "WD1xx": {
+    "underkategori": "Installationskabel",
+    "BSABwr": "SCC",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WD2xx": {
+    "underkategori": "Kraftkabel",
+    "BSABwr": "SCB",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WD3xx": {
+    "underkategori": "Hängspiralkabel",
+    "BSABwr": "SCR",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WF1xx": {
+    "underkategori": "Bussystemskabel",
+    "BSABwr": "SCN",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WG1xx": {
+    "underkategori": "Styrkabel",
+    "BSABwr": "SCM",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WG2xx": {
+    "underkategori": "Anslutningskabel",
+    "BSABwr": "SCK",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WG3xx": {
+    "underkategori": "Teleledning",
+    "BSABwr": "SCF",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WG4xx": {
+    "underkategori": "Koaxialkabel",
+    "BSABwr": "SCH",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "WH1xx": {
+    "underkategori": "Fiberkabel",
+    "BSABwr": "SCJ",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   }
+  },
+  "Kanalisation, förläggningsmaterial": {
+   "UA1xx": {
+    "underkategori": "Fundament",
+    "BSABwr": "SBB.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UA2xx": {
+    "underkategori": "Elstativ",
+    "BSABwr": "SBK.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UB1xx": {
+    "underkategori": "Elinstallationsrör (VP-rör)",
+    "BSABwr": "SBQ",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UB2xx": {
+    "underkategori": "Kabelstege",
+    "BSABwr": "SBD.311",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. i BIP 1.8 (förr: Kabelstege lätt)",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UB3xx": {
+    "underkategori": "Kabelstege, förstärkt",
+    "BSABwr": "SBD.312",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. i BIP 1.8 (förr: Kabelstege, tung)",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UB4xx": {
+    "underkategori": "Kabelränna, lätt",
+    "BSABwr": "SBD.331",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. BSABwr i BIP 1.8",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UB5xx": {
+    "underkategori": "Kabelränna, tung",
+    "BSABwr": "SBD.331",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. BSABwr i BIP 1.8",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UB6xx": {
+    "underkategori": "Trådstege, lätt",
+    "BSABwr": "SBD.32",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. BSABwr i BIP 1.8",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UB7xx": {
+    "underkategori": "Trådstege, tung",
+    "BSABwr": "SBD.32",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. BSABwr i BIP 1.8",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UC1xx": {
+    "underkategori": "Dosa",
+    "BSABwr": "SBE",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "3.0.3",
+    "synonyme": "",
+    "version": "Reviderad underkategori i BIP 3.0.3"
+   },
+   "UC2xx": {
+    "underkategori": "Ellist",
+    "BSABwr": "SBF.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UC3xx": {
+    "underkategori": "Installationskanal",
+    "BSABwr": "SBF.3",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UC4xx": {
+    "underkategori": "Elkanal",
+    "BSABwr": "SBF.5",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UC5xx": {
+    "underkategori": "Uttagsstav",
+    "BSABwr": "SBG.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UC6xx": {
+    "underkategori": "Golvkanal",
+    "BSABwr": "SBF.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UC7xx": {
+    "underkategori": "Vårdrumspanel",
+    "BSABwr": "SBF.4",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "",
+    "synonyme": "",
+    "version": "1.0"
+   },
+   "UB8xx": {
+    "underkategori": "Armaturskena. (Endast hållande av armatur och av kablar. Ej strömförande.)",
+    "BSABwr": "SBD.332",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. BSABwr  BIP 1.8",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UC9xx-G": {
+    "underkategori": "Golvbox",
+    "BSABwr": "SBG.6",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 1.6. Installationsutförande: G=Golv",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "UC9xy": {
+    "underkategori": "Uttagsbox",
+    "BSABwr": "SBG.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "UH1xx": {
+    "underkategori": "Elskåp",
+    "BSABwr": "SBK",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev i BIP 2.1",
+    "synonyme": "",
+    "version": "2.1"
+   },
+   "UH2xx": {
+    "underkategori": "Batteriskåp",
+    "BSABwr": "SBK",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "UA4xx": {
+    "underkategori": "Upphängningar, konsoler och fästen för kabelstegar, trådstegar och kabelrännor",
+    "BSABwr": "SBD.3",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. BSABwr  BIP 1.8",
+    "synonyme": "",
+    "version": "1.8"
+   },
+   "UR1xx": {
+    "underkategori": "Fästdon för apparater, el- och telekablar, ledare mm",
+    "BSABwr": "SBL.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.7",
+    "synonyme": "",
+    "version": "1.7"
+   }
+  },
+  "Skarvar och förbindningsdon": {
+   "XE1xx": {
+    "underkategori": "Huvudjordskena",
+    "BSABwr": "SDC.413",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "XE2xx": {
+    "underkategori": "Sekundärjordskena",
+    "BSABwr": "SDC.413",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev BSABwr BIP 3.0",
+    "synonyme": "",
+    "version": "3.0"
+   },
+   "ANSL.xxq": {
+    "underkategori": "Elektriska förbindningar",
+    "BSABwr": "SDB.1",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Där xxq är den TypeID eller ObjectID som ansluts. Ny TypeID i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "XE3xx": {
+    "underkategori": "Anslutningsdon i telesystem",
+    "BSABwr": "SDC.42",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Rev. BSABwr i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   },
+   "XD7xx": {
+    "underkategori": "Fördelningsbox",
+    "BSABwr": "SDD.2",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "XE4xx": {
+    "underkategori": "Referensjord",
+    "BSABwr": "SDC.4341",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.5",
+    "synonyme": "",
+    "version": "1.5"
+   },
+   "XE5xx": {
+    "underkategori": "Anslutningsdon i spänningsutjämningssystem",
+    "BSABwr": "SDC.43",
+    "BSABe": "",
+    "BSAB83": "",
+    "kommentar": "Ny i BIP 1.6",
+    "synonyme": "",
+    "version": "1.6"
+   }
+  }
+ }
+}
